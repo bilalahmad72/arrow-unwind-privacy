@@ -1,6 +1,6 @@
-# Arrow Unwind - Privacy Policy
+# Arrow Escape Puzzle: Unwind - Privacy Policy
 
-Privacy policy for **Arrow Unwind: Puzzle Escape** (Android), published by Appo Soft.
+Privacy policy for **Arrow Escape Puzzle: Unwind** (Android), published by Appo Soft.
 
 **Live page:** https://bilalahmad72.github.io/arrow-unwind-privacy/
 
